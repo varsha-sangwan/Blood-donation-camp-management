@@ -10,7 +10,7 @@ registerForm.addEventListener("submit", function(event) {
         "Thank you, " + name + "! Registration successful.";
 
     register.classList.add("hidden"); /* switch stages */
-    eligibility.classList.remove("hidden");
+    appointment.classList.remove("hidden");
 });
 
 
@@ -29,7 +29,7 @@ function checkEligibility() {
         msg.innerText =
             "All checklist conditions are met! Consult medical staff for final eligibility.";
             eligibility.classList.add("hidden"); /* switch stages */
-            appointment.classList.remove("hidden");
+            register.classList.remove("hidden");
     } else {
         msg.innerText =
             "Some checklist conditions are not met. Please consult medical staff.";
